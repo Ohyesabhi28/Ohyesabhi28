@@ -163,7 +163,7 @@ Serverless GitHub PR reviewer that uses **Amazon Bedrock** and 17+ ML-specific r
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar-dark.svg"/>
-  <img alt="Isometric contribution calendar" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar.svg" width="100%"/>
+  <img alt="Isometric contribution calendar" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar.svg" width="480"/>
 </picture>
 
 <picture>
