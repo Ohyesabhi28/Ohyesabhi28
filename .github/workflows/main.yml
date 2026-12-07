@@ -13,6 +13,8 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    env:
+      HAS_STATS_TOKEN: ${{ secrets.ACCESS_TOKEN != '' }}
     steps:
       - uses: Sur1ive/contribution-fx@0c7303e3949901701337755cacef30ba2674130b
         with:
@@ -20,6 +22,20 @@ jobs:
           outputs: |
             dist/contribution-fx.svg?theme=fx1
             dist/contribution-fx-dark.svg?theme=fx1&mode=dark
+
+      # jstrieb/github-stats 2.0.1, checksum-pinned. Skipped until the ACCESS_TOKEN secret exists.
+      - name: Generate stats cards
+        if: env.HAS_STATS_TOKEN == 'true'
+        run: |
+          curl -sSfL -o github-stats https://github.com/jstrieb/github-stats/releases/download/2.0.1/github-stats_x86_64-linux
+          echo "5e15e02803559cec5b5bdae4f202939846789c4cd3a34cfd24ee9ff13d6902c5  github-stats" | sha256sum -c -
+          chmod +x github-stats
+          mkdir -p dist
+          ./github-stats --overview-output-file dist/overview.svg --languages-output-file dist/languages.svg
+        env:
+          ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
+          SILENT: "true"
+          MAX_RETRIES: "5"
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
