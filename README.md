@@ -159,11 +159,10 @@ Serverless GitHub PR reviewer that uses **Amazon Bedrock** and 17+ ML-specific r
 <img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/languages.svg#gh-dark-mode-only" alt="Languages used"/>
 <img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/languages.svg#gh-light-mode-only" alt="Languages used"/>
 
-<img src="https://streak-stats.demolab.com?user=Ohyesabhi28&theme=tokyonight&hide_border=true"/>
-
+<img src="https://streak-stats.demolab.com?user=Ohyesabhi28&theme=tokyonight&hide_border=true&card_width=480&card_height=330" alt="GitHub streak" width="49%"/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar-dark.svg"/>
-  <img alt="Isometric contribution calendar" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar.svg" width="480"/>
+  <img alt="Isometric contribution calendar" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar.svg" width="49%"/>
 </picture>
 
 <picture>
