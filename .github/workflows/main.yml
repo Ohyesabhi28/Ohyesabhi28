@@ -55,6 +55,8 @@ jobs:
         run: |
           mkdir -p dist
           sudo cp /metrics_renders/isocalendar.svg dist/isocalendar.svg
+          # Dark variant: swap GitHub's light calendar colours for its dark ones
+          sed 's/"#ebedf0"/"#161b22"/g; s/"#9be9a8"/"#0e4429"/g; s/"#40c463"/"#006d32"/g; s/"#216e39"/"#39d353"/g; s/"#30a14e"/"#26a641"/g' dist/isocalendar.svg > dist/isocalendar-dark.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

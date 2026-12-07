@@ -162,6 +162,11 @@ Serverless GitHub PR reviewer that uses **Amazon Bedrock** and 17+ ML-specific r
 <img src="https://streak-stats.demolab.com?user=Ohyesabhi28&theme=tokyonight&hide_border=true"/>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar-dark.svg"/>
+  <img alt="Isometric contribution calendar" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar.svg" width="100%"/>
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/contribution-fx-dark.svg"/>
   <img alt="Contribution graph as a candlestick chart" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/contribution-fx.svg"/>
 </picture>
