@@ -154,12 +154,15 @@ Serverless GitHub PR reviewer that uses **Amazon Bedrock** and 17+ ML-specific r
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/overview.svg#gh-dark-mode-only" alt="GitHub statistics"/>
-<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/overview.svg#gh-light-mode-only" alt="GitHub statistics"/>
-<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/languages.svg#gh-dark-mode-only" alt="Languages used"/>
-<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/languages.svg#gh-light-mode-only" alt="Languages used"/>
+<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/overview.svg#gh-dark-mode-only" alt="GitHub statistics" width="49%"/>
+<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/overview.svg#gh-light-mode-only" alt="GitHub statistics" width="49%"/>
+<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/languages.svg#gh-dark-mode-only" alt="Languages used" width="49%"/>
+<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/languages.svg#gh-light-mode-only" alt="Languages used" width="49%"/>
 
-<img src="https://streak-stats.demolab.com?user=Ohyesabhi28&theme=tokyonight&hide_border=true&card_width=480&card_height=330" alt="GitHub streak" width="49%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ohyesabhi28&card_width=480&card_height=330&border_radius=8&background=0D1117&border=6E7681&stroke=6E7681&ring=58A6FF&fire=F78166&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Ohyesabhi28&card_width=480&card_height=330&border_radius=8&background=FFFFFF&border=E1E4E8&stroke=E1E4E8&ring=0366D6&fire=F78166&currStreakNum=24292F&sideNums=24292F&currStreakLabel=0366D6&sideLabels=57606A&dates=6E7781" width="49%"/>
+</picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar-dark.svg"/>
   <img alt="Isometric contribution calendar" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/isocalendar.svg" width="49%"/>
@@ -167,7 +170,7 @@ Serverless GitHub PR reviewer that uses **Amazon Bedrock** and 17+ ML-specific r
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/contribution-fx-dark.svg"/>
-  <img alt="Contribution graph as a candlestick chart" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/contribution-fx.svg"/>
+  <img alt="Contribution graph as a candlestick chart" src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/contribution-fx.svg" width="98%"/>
 </picture>
 
 </div>

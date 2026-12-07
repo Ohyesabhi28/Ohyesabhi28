@@ -54,9 +54,26 @@ jobs:
         if: env.HAS_STATS_TOKEN == 'true'
         run: |
           mkdir -p dist
-          sudo cp /metrics_renders/isocalendar.svg dist/isocalendar.svg
-          # Dark variant: swap GitHub's light calendar colours for its dark ones
-          sed 's/"#ebedf0"/"#161b22"/g; s/"#9be9a8"/"#0e4429"/g; s/"#40c463"/"#006d32"/g; s/"#216e39"/"#39d353"/g; s/"#30a14e"/"#26a641"/g' dist/isocalendar.svg > dist/isocalendar-dark.svg
+          sudo chown "$USER" dist
+          # Frame the calendar like the other cards, in light and dark
+          python3 - <<'PY'
+          import re
+          src = open("/metrics_renders/isocalendar.svg", encoding="utf-8").read()
+          themes = {
+              "isocalendar.svg": ("#ffffff", "#e1e4e8", {}),
+              "isocalendar-dark.svg": ("#0d1117", "#6e7681", {
+                  '"#ebedf0"': '"#161b22"', '"#9be9a8"': '"#0e4429"', '"#40c463"': '"#006d32"',
+                  '"#30a14e"': '"#26a641"', '"#216e39"': '"#39d353"', "#0366d6": "#58a6ff", "#777": "#c9d1d9"}),
+          }
+          for name, (background, border, colours) in themes.items():
+              svg = src
+              for old, new in colours.items():
+                  svg = svg.replace(old, new)
+              tag = re.search(r"<svg[^>]*>", svg).group(0)
+              framed = tag[:-1] + ' viewBox="-12 -12 504 346">' + (
+                  f'<rect x="-11.5" y="-11.5" width="503" height="345" rx="8" fill="{background}" stroke="{border}"/>')
+              open("dist/" + name, "w", encoding="utf-8").write(svg.replace(tag, framed, 1))
+          PY
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
