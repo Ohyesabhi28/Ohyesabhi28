@@ -154,8 +154,10 @@ Serverless GitHub PR reviewer that uses **Amazon Bedrock** and 17+ ML-specific r
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ohyesabhi28&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ohyesabhi28&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/overview.svg#gh-dark-mode-only" alt="GitHub statistics"/>
+<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/overview.svg#gh-light-mode-only" alt="GitHub statistics"/>
+<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/languages.svg#gh-dark-mode-only" alt="Languages used"/>
+<img src="https://raw.githubusercontent.com/Ohyesabhi28/Ohyesabhi28/output/languages.svg#gh-light-mode-only" alt="Languages used"/>
 
 <img src="https://streak-stats.demolab.com?user=Ohyesabhi28&theme=tokyonight&hide_border=true"/>
 
