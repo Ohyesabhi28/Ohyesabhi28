@@ -26,22 +26,16 @@ jobs:
       # jstrieb/github-stats 2.0.1, checksum-pinned. Skipped until the ACCESS_TOKEN secret exists.
       - name: Generate stats cards
         if: env.HAS_STATS_TOKEN == 'true'
+        continue-on-error: true
         run: |
           curl -sSfL -o github-stats https://github.com/jstrieb/github-stats/releases/download/2.0.1/github-stats_x86_64-linux
           echo "5e15e02803559cec5b5bdae4f202939846789c4cd3a34cfd24ee9ff13d6902c5  github-stats" | sha256sum -c -
           chmod +x github-stats
           mkdir -p dist
-          # The GitHub API occasionally returns a non-JSON response, which crashes the binary
-          # with "UnexpectedToken". Retry before giving up.
-          for attempt in 1 2 3; do
-            ./github-stats --overview-output-file dist/overview.svg --languages-output-file dist/languages.svg && exit 0
-            echo "github-stats failed (attempt $attempt of 3)"
-            sleep $((attempt * 30))
-          done
-          exit 1
+          ./github-stats --overview-output-file dist/overview.svg --languages-output-file dist/languages.svg
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
-          SILENT: "true"
+          SILENT: "false"
           MAX_RETRIES: "5"
 
       - name: Generate isometric calendar
