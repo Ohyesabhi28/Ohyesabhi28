@@ -31,7 +31,14 @@ jobs:
           echo "5e15e02803559cec5b5bdae4f202939846789c4cd3a34cfd24ee9ff13d6902c5  github-stats" | sha256sum -c -
           chmod +x github-stats
           mkdir -p dist
-          ./github-stats --overview-output-file dist/overview.svg --languages-output-file dist/languages.svg
+          # The GitHub API occasionally returns a non-JSON response, which crashes the binary
+          # with "UnexpectedToken". Retry before giving up.
+          for attempt in 1 2 3; do
+            ./github-stats --overview-output-file dist/overview.svg --languages-output-file dist/languages.svg && exit 0
+            echo "github-stats failed (attempt $attempt of 3)"
+            sleep $((attempt * 30))
+          done
+          exit 1
         env:
           ACCESS_TOKEN: ${{ secrets.ACCESS_TOKEN }}
           SILENT: "true"
